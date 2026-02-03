@@ -1,0 +1,234 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Valentine.exe 💖✨&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: 'Comic Sans MS', cursive;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #ffb6c1, #ffe6f0, #ffc0cb);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1, h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #ff1493;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow: 0 0 10px white, 0 0 25px hotpink;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.glitter {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: sparkle 1.5s infinite alternate;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes sparkle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>from { text-shadow: 0 0 5px white; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>to { text-shadow: 0 0 20px white, 0 0 40px hotpink; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>button {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 15px 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(45deg, #ff69b4, #ff1493);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 15px hotpink;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.2s, box-shadow 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(1.1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 30px white, 0 0 50px hotpink;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hearts {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.heart {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: floatUp 6s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes floatUp {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>from { transform: translateY(100vh); opacity: 0; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>to { transform: translateY(-10vh); opacity: 1; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>canvas {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 999;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;canvas id="celebration"&gt;&lt;/canvas&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="hearts" id="hearts"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1 id="question" class="glitter"&gt;&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div id="options"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const questionEl = document.getElementById("question");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const optionsEl = document.getElementById("options");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function resetOptions() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>optionsEl.innerHTML = "";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function createButton(text, action) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const btn = document.createElement("button");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.textContent = text;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>btn.onclick = action;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>optionsEl.appendChild(btn);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* floating hearts */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>setInterval(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const heart = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.className = "heart";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.textContent = ["💖","💘","💝","💗","💞","💕"][Math.floor(Math.random()*6)];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.style.left = Math.random() * 100 + "vw";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>heart.style.animationDuration = (4 + Math.random()*4) + "s";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("hearts").appendChild(heart);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; heart.remove(), 8000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}, 300);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* QUESTION 1 */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function question1() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>questionEl.textContent = "✨ When did we first start dating? ✨";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resetOptions();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>createButton("29th September", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert("❌ Error. Try again 😌");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>question1();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>createButton("30th September", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert("✅ Good job 💖");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>question2();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* QUESTION 2 */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function question2() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>questionEl.textContent = "💗 How much do you love Sakina? 💗";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resetOptions();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>createButton("A little", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert("❌ ERROR ❌");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>question2();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>createButton("+++28391801380483048 💖💗💞💘💝💓💟💕", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>questionEl.innerHTML =</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"Correct 😳💖&lt;br&gt;&lt;br&gt;+++28391801380483048 💖💗💞💘💝💓💟💕&lt;br&gt;🐻‍❄️😊";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(question3, 2500);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* QUESTION 3 */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function question3() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>questionEl.textContent = "💌 Will you be my Valentine? 💌";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resetOptions();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>createButton("Yes 💕", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>launchCelebration();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>createButton("No", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const confirmNo = confirm(</p>
+<p class="p1"><span class="Apple-converted-space">          </span>"⚠️ This could lead to upsetting Sakina.\nAre you sure you want to proceed?"</p>
+<p class="p1"><span class="Apple-converted-space">        </span>);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (confirmNo) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>alert("Wrong choice. Redirecting… 😌");</p>
+<p class="p1"><span class="Apple-converted-space">          </span>question3();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* CONFETTI + FIREWORKS */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function launchCelebration() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.body.innerHTML += `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="glitter"&gt;🎆 HAPPY VALENTINE’S DAY 🎆&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="glitter"&gt;💖 Sakina loves you 💖&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const canvas = document.getElementById("celebration");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const ctx = canvas.getContext("2d");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>canvas.width = window.innerWidth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>canvas.height = window.innerHeight;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const particles = [];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>function color() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return `hsl(${Math.random()*360},100%,60%)`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>function firework() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const x = Math.random()*canvas.width;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const y = Math.random()*canvas.height/2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>for (let i=0;i&lt;100;i++) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>particles.push({</p>
+<p class="p1"><span class="Apple-converted-space">            </span>x, y,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>angle: Math.random()*Math.PI*2,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>speed: Math.random()*6+2,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>life: 80,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: color()</p>
+<p class="p1"><span class="Apple-converted-space">          </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>function animate() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.clearRect(0,0,canvas.width,canvas.height);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>particles.forEach((p,i) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.fillStyle = p.color;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.arc(p.x,p.y,2,0,Math.PI*2);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>ctx.fill();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.x += Math.cos(p.angle)*p.speed;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.y += Math.sin(p.angle)*p.speed;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>p.life--;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (p.life&lt;=0) particles.splice(i,1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>requestAnimationFrame(animate);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>setInterval(firework, 600);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animate();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>question1();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
